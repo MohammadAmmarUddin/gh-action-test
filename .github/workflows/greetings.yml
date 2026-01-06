@@ -1,0 +1,11 @@
+name: deploy ci and cd
+
+on: push
+
+jobs:
+  my-first-job:
+    runs-on: windows-latest
+
+    steps:
+      - name: Print a message
+        run: echo "CI/CD workflow is running"
